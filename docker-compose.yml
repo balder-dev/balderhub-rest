@@ -1,0 +1,25 @@
+services:
+  django:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: sh -c "python manage.py migrate && python manage.py runserver 0.0.0.0:8000"
+    volumes:
+      - ./tests/app/bookstore:/code
+    ports:
+      - "127.0.0.1:8000:8000"
+  testd:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ${CONTAINER_NAME_TEST:-test}
+    environment:
+      DJANGO_HOSTNAME: 'django'
+      DJANGO_SUPERUSER_USERNAME: 'testuser'
+      DJANGO_SUPERUSER_EMAIL: 'testuser@example.com'
+      DJANGO_SUPERUSER_PASSWORD: 'PfTk2UIX9s1LJFPgiBihflbjC6Ur9'
+    volumes:
+      - ./src:/code/src
+      - ./tests:/code/tests
+    depends_on:
+      - django
