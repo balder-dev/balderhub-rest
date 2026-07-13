@@ -8,7 +8,7 @@ out the `official documentation <https://docs.balder.dev>`_ first.
 
 ``balderhub-rest`` is a BalderHub package that provides
 **ready-to-use, high-quality test scenarios and building blocks** for comprehensively validating
-**REST API endpoints** using the powerful Balder testing framework.
+**REST API endpoints** using the Balder testing framework.
 
 It builds on top of ``balderhub-crud`` and offers specialized features, parsers and utilities tailored
 for testing Create, Read, Update and Delete (CRUD) operations over HTTP/REST interfaces.
@@ -31,7 +31,7 @@ What you will find in this package
   - Helper functions for field collection, filling and error message generation
 
 - **Integration with balderhub-crud and balderhub-data** - Seamless data modeling, validation and
-  cross-device verification powered by Pydantic-style ``DataItem`` models.
+  cross-device verification powered by Pydantic-style ``SingleDataItem`` models.
 
 .. note::
    Please note, this package is still under development. If you would like to contribute, take a look into the
@@ -46,3 +46,4 @@ What you will find in this package
    features.rst
    examples.rst
    utilities.rst
+   contrib.rst
