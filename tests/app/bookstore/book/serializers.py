@@ -29,5 +29,3 @@ class BookSerializer(serializers.ModelSerializer):
     class Meta:
         model = Book
         fields = '__all__'
-
-    category = CategorySerializer(many=True, read_only=True)
