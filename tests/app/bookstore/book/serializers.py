@@ -29,3 +29,12 @@ class BookSerializer(serializers.ModelSerializer):
     class Meta:
         model = Book
         fields = '__all__'
+
+
+class NestedBookSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Book
+        fields = '__all__'
+
+    author = AuthorSerializer(read_only=True)
+    categories = CategorySerializer(many=True, read_only=True)
