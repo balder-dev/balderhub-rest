@@ -6,7 +6,8 @@ scenarios that are implemented in this BalderHub package.
 
 
 .. note::
-    This BalderHub project doesn't have any scenarios.
+    This BalderHub project doesn't have any scenarios at the moment. It provides support for the scenarios of the
+    `balderhub-crud project <https://hub.balder.dev/projects/crud/en/latest/scenarios.html>`_.
 
 
 .. todo add your scenarios with .. autoclass
