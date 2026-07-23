@@ -21,7 +21,18 @@ author = 'Max Stahlschmidt'
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
 
-extensions = ['sphinx.ext.autodoc']
+extensions = [
+    'sphinx.ext.autodoc',
+    'sphinx.ext.autosectionlabel',
+    'sphinx.ext.intersphinx'
+]
+
+# === Intersphinx Mapping ===
+intersphinx_mapping = {
+    'baldertest': ('https://docs.balder.dev/en/stable/', None),
+    'balderhub-data': ('https://hub.balder.dev/projects/data/en/latest/', None),
+    'balderhub-crud': ('https://hub.balder.dev/projects/crud/en/latest/', None),
+}
 
 templates_path = ['_templates']
 exclude_patterns = []
